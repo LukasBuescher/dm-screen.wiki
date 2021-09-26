@@ -2,7 +2,6 @@
 1. Platform: Google Cloud
    - GitHub Pages does not allow non-static data storage
    - Market share
-   - Linux
 2. Frontend: Angular
    - Typescript
    - Extensive Community Support 
